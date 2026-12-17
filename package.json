@@ -1,0 +1,15 @@
+{
+  "name": "ara1093-sanitation-guardian",
+  "version": "1.0.0",
+  "description": "Sanitation Guardian (Guardião de Saneamento): local risk matrix for sanitation areas — contamination, leakage and flooding scores, alerts and preventive actions. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
