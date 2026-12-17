@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-label="Sanitation risk matrix per area">
+<rect width="920" height="520" fill="#140709"/>
+<text x="36" y="38" fill="#fff1f1" font-family="system-ui,sans-serif" font-size="22" font-weight="bold">ARA 1093 · Sanitation Guardian — risk matrix</text>
+<text x="36" y="60" fill="#c99a9a" font-family="system-ui,sans-serif" font-size="13.5">Fictional demo areas · 2026-12-17 · cell = risk 0–100 · overall = 45% contamination + 25% leakage + 30% flooding</text>
+<g font-family="system-ui,sans-serif">
+<text x="265" y="82" fill="#ffb3b3" font-size="14" font-weight="bold" text-anchor="middle">Contamination</text>
+<text x="423" y="82" fill="#ffb3b3" font-size="14" font-weight="bold" text-anchor="middle">Leakage</text>
+<text x="581" y="82" fill="#ffb3b3" font-size="14" font-weight="bold" text-anchor="middle">Flooding</text>
+<text x="754" y="82" fill="#ffb3b3" font-size="14" font-weight="bold" text-anchor="middle">Overall risk</text>
+<text x="176" y="122" fill="#ffe4e4" font-size="14.5" text-anchor="end">A1 · Hillcrest</text>
+<rect x="190" y="96" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="265" y="123" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">2.8</text>
+<rect x="348" y="96" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="423" y="123" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">17.8</text>
+<rect x="506" y="96" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="581" y="123" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">11.5</text>
+<rect x="664" y="105" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="105" width="16.5" height="24" rx="8" fill="#2dd4bf"/>
+<text x="854" y="123" fill="#fff1f1" font-size="16" font-weight="bold">9.16</text>
+<text x="176" y="172" fill="#ffe4e4" font-size="14.5" text-anchor="end">A2 · Riverside</text>
+<rect x="190" y="146" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="265" y="173" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">12</text>
+<rect x="348" y="146" width="150" height="42" rx="10" fill="#facc15" fill-opacity="0.28" stroke="#facc15" stroke-width="1.5"/><text x="423" y="173" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">36.97</text>
+<rect x="506" y="146" width="150" height="42" rx="10" fill="#ff8a5c" fill-opacity="0.28" stroke="#ff8a5c" stroke-width="1.5"/><text x="581" y="173" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">64.8</text>
+<rect x="664" y="155" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="155" width="61.3" height="24" rx="8" fill="#facc15"/>
+<text x="854" y="173" fill="#fff1f1" font-size="16" font-weight="bold">34.08</text>
+<text x="176" y="222" fill="#ffe4e4" font-size="14.5" text-anchor="end">B1 · Old Town</text>
+<rect x="190" y="196" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="265" y="223" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">7.15</text>
+<rect x="348" y="196" width="150" height="42" rx="10" fill="#ff5a5a" fill-opacity="0.28" stroke="#ff5a5a" stroke-width="1.5"/><text x="423" y="223" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">88.53</text>
+<rect x="506" y="196" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="581" y="223" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">24.4</text>
+<rect x="664" y="205" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="205" width="58.8" height="24" rx="8" fill="#facc15"/>
+<text x="854" y="223" fill="#fff1f1" font-size="16" font-weight="bold">32.67</text>
+<text x="176" y="272" fill="#ffe4e4" font-size="14.5" text-anchor="end">B2 · Low Market</text>
+<rect x="190" y="246" width="150" height="42" rx="10" fill="#ff5a5a" fill-opacity="0.28" stroke="#ff5a5a" stroke-width="1.5"/><text x="265" y="273" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">70.2</text>
+<rect x="348" y="246" width="150" height="42" rx="10" fill="#ff8a5c" fill-opacity="0.28" stroke="#ff8a5c" stroke-width="1.5"/><text x="423" y="273" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">56.27</text>
+<rect x="506" y="246" width="150" height="42" rx="10" fill="#ff8a5c" fill-opacity="0.28" stroke="#ff8a5c" stroke-width="1.5"/><text x="581" y="273" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">52.45</text>
+<rect x="664" y="255" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="255" width="110.5" height="24" rx="8" fill="#ff8a5c"/>
+<text x="854" y="273" fill="#fff1f1" font-size="16" font-weight="bold">61.39</text>
+<text x="176" y="322" fill="#ffe4e4" font-size="14.5" text-anchor="end">C1 · North Heights</text>
+<rect x="190" y="296" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="265" y="323" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">7.9</text>
+<rect x="348" y="296" width="150" height="42" rx="10" fill="#facc15" fill-opacity="0.28" stroke="#facc15" stroke-width="1.5"/><text x="423" y="323" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">41.9</text>
+<rect x="506" y="296" width="150" height="42" rx="10" fill="#facc15" fill-opacity="0.28" stroke="#facc15" stroke-width="1.5"/><text x="581" y="323" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">26.65</text>
+<rect x="664" y="305" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="305" width="39.7" height="24" rx="8" fill="#2dd4bf"/>
+<text x="854" y="323" fill="#fff1f1" font-size="16" font-weight="bold">22.03</text>
+<text x="176" y="372" fill="#ffe4e4" font-size="14.5" text-anchor="end">C2 · Canal District</text>
+<rect x="190" y="346" width="150" height="42" rx="10" fill="#facc15" fill-opacity="0.28" stroke="#facc15" stroke-width="1.5"/><text x="265" y="373" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">29.95</text>
+<rect x="348" y="346" width="150" height="42" rx="10" fill="#ff8a5c" fill-opacity="0.28" stroke="#ff8a5c" stroke-width="1.5"/><text x="423" y="373" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">48.3</text>
+<rect x="506" y="346" width="150" height="42" rx="10" fill="#ff5a5a" fill-opacity="0.28" stroke="#ff5a5a" stroke-width="1.5"/><text x="581" y="373" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">67.4</text>
+<rect x="664" y="355" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="355" width="82.4" height="24" rx="8" fill="#ff8a5c"/>
+<text x="854" y="373" fill="#fff1f1" font-size="16" font-weight="bold">45.77</text>
+<text x="176" y="422" fill="#ffe4e4" font-size="14.5" text-anchor="end">D1 · Garden Suburb</text>
+<rect x="190" y="396" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="265" y="423" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">1.7</text>
+<rect x="348" y="396" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="423" y="423" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">12.7</text>
+<rect x="506" y="396" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="581" y="423" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">8.7</text>
+<rect x="664" y="405" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="405" width="11.8" height="24" rx="8" fill="#2dd4bf"/>
+<text x="854" y="423" fill="#fff1f1" font-size="16" font-weight="bold">6.55</text>
+<text x="176" y="472" fill="#ffe4e4" font-size="14.5" text-anchor="end">D2 · Industrial Edge</text>
+<rect x="190" y="446" width="150" height="42" rx="10" fill="#2dd4bf" fill-opacity="0.28" stroke="#2dd4bf" stroke-width="1.5"/><text x="265" y="473" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">18.85</text>
+<rect x="348" y="446" width="150" height="42" rx="10" fill="#ff5a5a" fill-opacity="0.28" stroke="#ff5a5a" stroke-width="1.5"/><text x="423" y="473" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">70.43</text>
+<rect x="506" y="446" width="150" height="42" rx="10" fill="#facc15" fill-opacity="0.28" stroke="#facc15" stroke-width="1.5"/><text x="581" y="473" fill="#fff1f1" font-size="17" font-weight="bold" text-anchor="middle">33.75</text>
+<rect x="664" y="455" width="180" height="24" rx="8" fill="#2a1215"/>
+<rect x="664" y="455" width="65.2" height="24" rx="8" fill="#facc15"/>
+<text x="854" y="473" fill="#fff1f1" font-size="16" font-weight="bold">36.22</text>
+</g>
+</svg>
